@@ -1,0 +1,33 @@
+{
+ "id": "w268",
+ "repo": "jonankoshuboshimeisoko",
+ "repository": "https://github.com/boku-kai/jonankoshuboshimeisoko",
+ "title": "汝南公主墓誌銘草稿",
+ "writer": "欧陽詢",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 137,
+  "books": [
+   {
+    "book": "汝南公主墓誌銘草稿 (1941 年の複製)",
+    "year": "1941",
+    "source": "https://dl.ndl.go.jp/pid/1104823",
+    "holder": "国立国会図書館",
+    "count": 137,
+    "scripts": {
+     "行書": 137
+    }
+   }
+  ]
+ }
+}
